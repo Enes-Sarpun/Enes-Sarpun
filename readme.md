@@ -1,81 +1,88 @@
-<h1 align="center">Hi, I'm Enes Sarpun 👋</h1>
+<h1 align="center">Enes Sarpün</h1>
 
 <p align="center">
-  Electrical & Electronics Engineering student working in AI, Machine Learning, Deep Learning and Computer Vision Systems.
+  Electrical &amp; Electronics Engineering Student &nbsp;·&nbsp; AI &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Deep Learning &nbsp;·&nbsp; Computer Vision
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/enes-sarpün-339314324">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.kaggle.com/enessarpn">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
-  <a href="https://huggingface.co/enessrpn">
-    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  </a>
-  <a href="mailto:enessarpun63@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://www.linkedin.com/in/enes-sarpün-339314324"><img src="https://img.shields.io/badge/LinkedIn-0D1B2A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwQjREOCI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a> 
+  <a href="https://www.kaggle.com/enessarpn"><img src="https://img.shields.io/badge/Kaggle-0D1B2A?style=for-the-badge&logo=kaggle&logoColor=00B4D8" alt="Kaggle"/></a> 
+  <a href="https://huggingface.co/enessrpn"><img src="https://img.shields.io/badge/Hugging%20Face-0D1B2A?style=for-the-badge&logo=huggingface&logoColor=00B4D8" alt="Hugging Face"/></a> 
+  <a href="mailto:enessarpun63@gmail.com"><img src="https://img.shields.io/badge/Email-0D1B2A?style=for-the-badge&logo=gmail&logoColor=00B4D8" alt="Email"/></a>
 </p>
 
 ---
 
 ### About Me
 
-- 🎓 Electrical & Electronics Engineering student at **Düzce University**.
-- 🤖 Focused on **AI, Machine Learning, Deep Learning and Computer Vision Systems**.
-- 🐍 I work mainly with **Python**, building data-driven and software-focused projects.
-- 📚 A lifelong learner, always exploring new technologies and sharpening my problem-solving skills.
+- Electrical &amp; Electronics Engineering student at **Düzce University**.
+- Focused on **AI, Machine Learning, Deep Learning and Computer Vision Systems**.
+- Working mainly with **Python**, building data-driven and software-focused projects.
+- A lifelong learner, always exploring new technologies and sharpening my problem-solving skills.
 
 ---
 
 ### Tech Stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
-
-
-**ML / Deep Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-
-**Data & Visualization**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logoColor=white)
-
-**GUI & Tools**
-
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat&logo=qt&logoColor=white)
-![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=flat&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-0D1B2A?style=for-the-badge&logo=python&logoColor=00B4D8" alt="Python"/>
+<img src="https://img.shields.io/badge/SQL-0D1B2A?style=for-the-badge&logo=postgresql&logoColor=00B4D8" alt="SQL"/>
+<img src="https://img.shields.io/badge/C%2B%2B-0D1B2A?style=for-the-badge&logo=cplusplus&logoColor=00B4D8" alt="C++"/>
+<img src="https://img.shields.io/badge/MATLAB-0D1B2A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBCNEQ4IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIgMTkgTDcgMTMgTDEwIDE1IEwxNSA0IEwyMiAxOSIvPjwvc3ZnPg%3D%3D" alt="MATLAB"/>
+</td>
+</tr>
+<tr>
+<td><b>ML / Deep Learning</b></td>
+<td>
+<img src="https://img.shields.io/badge/PyTorch-0D1B2A?style=for-the-badge&logo=pytorch&logoColor=00B4D8" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TensorFlow-0D1B2A?style=for-the-badge&logo=tensorflow&logoColor=00B4D8" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/OpenCV-0D1B2A?style=for-the-badge&logo=opencv&logoColor=00B4D8" alt="OpenCV"/>
+</td>
+</tr>
+<tr>
+<td><b>Data &amp; Visualization</b></td>
+<td>
+<img src="https://img.shields.io/badge/NumPy-0D1B2A?style=for-the-badge&logo=numpy&logoColor=00B4D8" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-0D1B2A?style=for-the-badge&logo=pandas&logoColor=00B4D8" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Matplotlib-0D1B2A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBCNEQ4IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgM3YxOGgxOCIvPjxwYXRoIGQ9Ik02IDE2bDQtNSA0IDMgNi04Ii8%2BPC9zdmc%2B" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Seaborn-0D1B2A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBCNEQ4IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgMjFoMTgiLz48cGF0aCBkPSJNNiAyMXYtNU0xMCAyMVY5TTE0IDIxVjVNMTggMjF2LTgiLz48L3N2Zz4%3D" alt="Seaborn"/>
+</td>
+</tr>
+<tr>
+<td><b>GUI &amp; Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/PyQt5-0D1B2A?style=for-the-badge&logo=qt&logoColor=00B4D8" alt="PyQt5"/>
+<img src="https://img.shields.io/badge/Tkinter-0D1B2A?style=for-the-badge&logo=python&logoColor=00B4D8" alt="Tkinter"/>
+<img src="https://img.shields.io/badge/Docker-0D1B2A?style=for-the-badge&logo=docker&logoColor=00B4D8" alt="Docker"/>
+</td>
+</tr>
+</table>
 
 ---
 
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Enes-Sarpun&show_icons=true&hide_border=true&theme=graywhite" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enes-Sarpun&layout=compact&hide_border=true&theme=graywhite" alt="Top Languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/stats-light.svg">
+    <img alt="GitHub Stats" width="49%" src="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/stats-light.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/langs-light.svg">
+    <img alt="Most Used Languages" width="49%" src="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/langs-light.svg">
+  </picture>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/snake.svg">
+  </picture>
+</p>
 
-
----
-
-<!-- Snake animation - GitHub Actions ile otomatik üretilir (kurulum adımları sohbette) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/snake.svg">
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Enes-Sarpun/Enes-Sarpun/output/snake.svg">
-</picture>

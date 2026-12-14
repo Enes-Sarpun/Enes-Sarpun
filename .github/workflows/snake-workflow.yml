@@ -1,9 +1,15 @@
-name: Generate Snake Animation
+name: Generate Profile Assets
 
 on:
   schedule:
     - cron: "0 0 * * *"   # Her gün gece yarısı çalışır
   workflow_dispatch:        # Manuel tetikleme butonu
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
 
 jobs:
   generate:
@@ -13,13 +19,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Generate stat cards
+        run: python scripts/generate_cards.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
       - name: Generate snake SVG
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Enes-Sarpun
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#0077B6&color_dots=#E3EBF3,#90E0EF,#48CAE4,#0096C7,#023E8A
+            dist/snake-dark.svg?palette=github-dark&color_snake=#00B4D8&color_dots=#13263A,#0B3C5D,#0077B6,#00B4D8,#90E0EF
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
