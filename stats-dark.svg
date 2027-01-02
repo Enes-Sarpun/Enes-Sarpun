@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195" role="img" aria-label="GitHub Stats">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: 600; fill: #00B4D8; }
+  .label { font-size: 13px; fill: #9FB3C8; }
+  .value { font-size: 13px; font-weight: 600; fill: #E6EDF3; }
+  .fade { opacity: 0; animation: in .5s ease-out forwards; }
+  @keyframes in { to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="399" height="194" rx="6" fill="#0D1B2A" stroke="#1B3049"/>
+<text x="25" y="35" class="title">GitHub Stats</text>
+<rect x="25" y="45" width="28" height="2" rx="1" fill="#00B4D8"/>
+<g class="fade" style="animation-delay:150ms"><rect x="25" y="69" width="4" height="4" rx="1" fill="#00B4D8"/><text x="38" y="76" class="label">Total Stars</text><text x="375" y="76" class="value" text-anchor="end">0</text></g>
+<g class="fade" style="animation-delay:250ms"><rect x="25" y="93" width="4" height="4" rx="1" fill="#00B4D8"/><text x="38" y="100" class="label">Public Repositories</text><text x="375" y="100" class="value" text-anchor="end">14</text></g>
+<g class="fade" style="animation-delay:350ms"><rect x="25" y="117" width="4" height="4" rx="1" fill="#00B4D8"/><text x="38" y="124" class="label">Commits (last 12 months)</text><text x="375" y="124" class="value" text-anchor="end">1,661</text></g>
+<g class="fade" style="animation-delay:450ms"><rect x="25" y="141" width="4" height="4" rx="1" fill="#00B4D8"/><text x="38" y="148" class="label">Contributions (last 12 months)</text><text x="375" y="148" class="value" text-anchor="end">1,673</text></g>
+<g class="fade" style="animation-delay:550ms"><rect x="25" y="165" width="4" height="4" rx="1" fill="#00B4D8"/><text x="38" y="172" class="label">Followers</text><text x="375" y="172" class="value" text-anchor="end">6</text></g>
+</svg>
